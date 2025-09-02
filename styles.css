@@ -1,0 +1,59 @@
+/* Layout base con Grid (simple) */
+* { box-sizing: border-box; }
+html, body { margin: 0; font-family: Arial, sans-serif; color: #222; }
+a { color: #0a58ff; text-decoration: none; }
+
+body {
+  display: grid;
+  grid-template-areas:
+    "header header"
+    "nav nav"
+    "sidebar main"
+    "footer footer";
+  grid-template-columns: 1fr 3fr;
+  gap: 1rem;
+  padding: 1rem;
+}
+
+/* Áreas */
+header { grid-area: header; background: #f3f4f6; padding: .5rem; }
+nav { grid-area: nav; background: #eef2ff; padding: .5rem; }
+aside { grid-area: sidebar; background: #fafafa; padding: .75rem; border: 1px solid #e5e7eb; }
+main { grid-area: main; padding: .5rem; }
+footer { grid-area: footer; background: #f3f4f6; padding: .5rem; text-align: center; }
+
+/* Navbar sencilla */
+.navlinks { display: flex; gap: .75rem; flex-wrap: wrap; list-style: none; margin: 0; padding: 0; }
+
+/* Tarjetas simples (reutilizable) */
+.grid-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+  gap: 1rem;
+}
+.card { border: 1px solid #e5e7eb; border-radius: 8px; padding: .75rem; background: #fff; }
+.card img { max-width: 100%; border-radius: 6px; }
+
+/* Listas accesibles básicas */
+ul { padding-left: 1rem; }
+
+/* Botones */
+.btn { display: inline-block; background: #0a58ff; color: #fff; padding: .5rem .75rem; border-radius: 6px; }
+.btn.whatsapp { background: #25d366; }
+
+/* Responsivo */
+@media (max-width: 768px) {
+  body {
+    grid-template-areas:
+      "header"
+      "nav"
+      "main"
+      "sidebar"
+      "footer";
+    grid-template-columns: 1fr;
+  }
+}
+.navlinks a[aria-current="page"] {
+  font-weight: bold;
+  text-decoration: underline;
+}

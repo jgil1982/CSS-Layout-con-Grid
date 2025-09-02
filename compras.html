@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Depas Usados - Compra</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <strong>🧾 Compra</strong>
+  </header>
+
+  <nav aria-label="Principal">
+  <ul class="navlinks">
+    <li><a href="./index.html">Inicio</a></li>
+    <li><a href="./testimonios.html">Testimonios</a></li>
+    <li><a href="./compras.html" aria-current="page">compras</a></li>
+  </ul>
+</nav>
+
+  <aside aria-label="Pasos de compra">
+    <h3>Pasos</h3>
+    <ol>
+      <li>Opciones</li>
+      <li>Envío</li>
+      <li>Pago</li>
+    </ol>
+  </aside>
+
+  <main>
+    <h1>Resumen y formulario</h1>
+
+    <section class="card">
+      <h4>Depa 2D · Lima</h4>
+      <p>58 m² · 1 baño · S/ 185,000</p>
+    </section>
+
+    <form class="card" aria-label="Formulario de compra">
+      <label>
+        Nombre
+        <input type="text" name="nombre" required />
+      </label>
+      <br />
+      <label>
+        Correo
+        <input type="email" name="correo" required />
+      </label>
+      <br />
+      <label>
+        Opción
+        <select name="opcion">
+          <option>Contado</option>
+          <option>Crédito</option>
+        </select>
+      </label>
+      <br /><br />
+      <button type="submit" class="btn">Enviar</button>
+      <!-- Logro 1: WhatsApp con mensaje predeterminado -->
+      <a
+        class="btn whatsapp"
+        target="_blank"
+        href="https://wa.me/51999999999?text=Hola,%20me%20interesa%20el%20Depa%202D%20en%20Lima%20(58m2,%20S/%20185,000)."
+      >
+        Comprar por WhatsApp
+      </a>
+    </form>
+  </main>
+
+  <footer>
+    © 2025 Depas Usados
+  </footer>
+</body>
+</html>
